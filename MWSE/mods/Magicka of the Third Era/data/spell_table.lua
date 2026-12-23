@@ -719,8 +719,8 @@ spell_table[318] = {const_cost = 30}
 spell_table[319] = {const_cost = 30}
 spell_table[320] = {const_cost = 30}
 spell_table[321] = {const_cost = 30}
--- Call Lightning
-spell_table[331] = {coef = 0.7, mag_pow = 0.7, dur_pow = 0, dur_offset = 10, const_offset = 2}
+-- Conjure Lightning
+spell_table[323] = {coef = 0.7, mag_pow = 0.7, dur_pow = 0, dur_offset = 10, const_offset = 2}
 
 -- Blink
 -- seems like a pretty powerful spell!

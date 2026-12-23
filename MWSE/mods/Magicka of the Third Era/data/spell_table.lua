@@ -499,7 +499,7 @@ spell_table[226] = {coef = 4.5, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
 spell_table[227] = {coef = 2.3, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
 -- Lich
 -- 30s = 35
-spell_table[228] = {coef = 4.4, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
+spell_table[228] = {coef = 4.18, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
 -- Bound --
 -- Bound Claymore
 -- 60s = 22
@@ -612,10 +612,9 @@ spell_table[268] = {coef = 2.7, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
 spell_table[269] = {coef = 4, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
 -- Draugr Lord
 -- 30s = 35
-spell_table[270] = {coef = 4.5, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
+spell_table[270] = {coef = 4.18, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
 -- Dridea
--- 30s = 31
-spell_table[271] = {coef = 4, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
+spell_table[271] = {coef = 3.55, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
 -- Dridea Monarch
 -- 750 hp??? Wth.
 -- 30s = 39
@@ -633,7 +632,7 @@ spell_table[275] = {coef = 2.7, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
 -- Greater Lich
 -- Yeah...
 -- 30s = 41
-spell_table[276] = {coef = 5.4, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
+spell_table[276] = {coef = 4.35, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
 -- Lamia
 -- Aren't they supposed to be aquatic? How does this even work?
 -- 30s = 14
@@ -897,7 +896,7 @@ spell_table[2091] = {coef = 3.05, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20
 spell_table[2092] = {coef = 3, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
 -- Summon Guardian
 -- 30s = 36
-spell_table[2093] = {coef = 4.55, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
+spell_table[2093] = {coef = 4.25, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
 -- Summon Rock Chisel Clannfear
 -- 30s = 13
 spell_table[2094] = {coef = 1.6, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
@@ -909,13 +908,13 @@ spell_table[2095] = spell_table[252]
 spell_table[2096] = {coef = 3.8, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
 -- Summon Dark Seducer
 -- 30s = 38
-spell_table[2097] = {coef = 4.7, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
+spell_table[2097] = {coef = 4.33, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
 -- Summon Vermai
 -- again, already made this for ME
 spell_table[2098] = spell_table[291]
 -- Summon Storm Monarch
 -- 30s = 35
-spell_table[2099] = {coef = 4.5, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
+spell_table[2099] = {coef = 4.2, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
 -- Summon Ice Wraith
 -- 30s = 25
 spell_table[2100] = {coef = 3.2, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
@@ -956,7 +955,7 @@ spell_table[2115] = spell_table[238]
 -- Bound Pauldrons
 spell_table[2116] = spell_table[239]
 -- Summon BoneldGr
-spell_table[2117] = {coef = 4.65, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
+spell_table[2117] = {coef = 4.3, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
 -- Banish Daedra
 spell_table[2119] = spell_table[220]
 -- Kyne's Intervention
@@ -997,6 +996,22 @@ spell_table[2125] = {coef = 1, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20, c
 spell_table[2132] = {coef = 1.75, mag_pow = 0.71, dur_pow = -0.225}
 -- Weapon Resartus
 spell_table[2133] = {coef = 1.75, mag_pow = 0.71, dur_pow = -0.225}
+-- Ethereal
+spell_table[2151] = {coef = 0.95, mag_pow = 0.65, dur_pow = 0, dur_offset = 10, const_offset = 2}
+-- Distract Humanoid (Tamriel Data - Illusion, mag = max wander distance, dur = seconds)
+-- 5 mag, 10s (Target) = 6.85 | 20 mag, 15s (premade) = 16.96 | 40 mag, 20s (Target) = 29.81
+spell_table[2137] = {coef = 0.35, mag_pow = 0.9, dur_pow = -0.8, area_pow = 0.1, dur_min = 10, ignore_magmin = true, const_offset = 3, range2_coef_mod = 1.1}
+-- Distract Creature (Tamriel Data - Illusion, slightly cheaper than Humanoid like Calm/Demoralize)
+-- 20 mag, 15s (premade) = 13.97
+spell_table[2136] = {coef = 0.3, mag_pow = 0.9, dur_pow = -0.8, area_pow = 0.1, dur_min = 10, ignore_magmin = true, const_offset = 2, range2_coef_mod = 1.1}
+-- Detect Valuables
+spell_table[2149] = {coef = 0.13, mag_pow = 0.7, dur_pow = -0.5, dur_offset = 20}
+-- Magicka Ward
+spell_table[2150] = {coef = 0.8, mag_pow = 0.65, dur_pow = 0, dur_offset = 10, const_offset = 2}
+-- Summon Nocturnal
+spell_table[2153] = {coef = 4.28, mag_pow = 0.7, dur_pow = -0.3, dur_offset = 20}
+-- Summon Spider Daedra
+spell_table[2146] = spell_table[271]
 
 -----------------
 -- Magicka of the Third Era

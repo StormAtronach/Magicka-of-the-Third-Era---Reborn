@@ -45,7 +45,7 @@ local New_Effects      = require("Magicka of the Third Era.modules.new_effects")
 ]]
 
 
-local version = "2.0"
+local version = "2.1"
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 

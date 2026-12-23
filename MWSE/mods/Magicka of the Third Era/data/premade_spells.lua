@@ -57,11 +57,65 @@ return {
   -- OAAB
   ABtv_sp_MilarHeal = {flat_mult = 0.9}, -- quest reward
   -- TR
-  T_Com_Con_PeryitonSpellSouth = {flat_mult = 0.85},
+  T_Com_Con_PeryitonSpellSouth = {fixed_cost = 35},
   T_Com_Con_PeryitonSpellFringes = {flat_mult = 0.85},
   T_Com_Con_PeryitonSpellWest = {flat_mult = 0.85},
-  T_Com_Con_PeryitonSpellNorth = {flat_mult = 0.85}, -- this is still useless (and the spell is useless by itself)
+  T_Com_Con_PeryitonSpellNorth = {fixed_cost = 26}, -- this is still useless (and the spell is useless by itself)
   T_Com_Con_PeryitonSpellEast = {flat_mult = 0.85},
+  -- TR & TD High-Tier Balance Overrides (castable around 85-100 skill)
+  ["T_Com_Alt_Fling"] = {fixed_cost = 24}, -- reduces cost from 37.17 (~68 Alteration for 100% chance)
+  ["T_Cr_Des_DridreaWebBloom"] = {flat_mult = 0.85, skill_table = {[0] = 0.5, [1] = 0, [2] = 0.5, [3] = 0, [4] = 0, [5] = 0}},
+  ["T_Com_Des_Revelations"] = {fixed_cost = 24, skill_table = {[0] = 0, [1] = 0, [2] = 1, [3] = 0, [4] = 0, [5] = 0}},
+  ["T_Com_Des_UNI_DaedricSeptis"] = {fixed_cost = 28}, -- brings 66.73 down to ~80 Destruction req
+  ["T_Com_Des_WindsStorm"] = {flat_mult = 0.80},      -- drops 38.77 to ~31.02 (~90 Destruction req)
+  ["T_Com_Des_IceStorm"] = {flat_mult = 0.85},          -- drops 36.45 to ~30.98 (~90 Destruction req)
+  ["T_Nor_Des_MountainWind"] = {skill_table = {[0] = 0, [1] = 0, [2] = 1, [3] = 0, [4] = 0, [5] = 0 }},
+  ["T_Cr_Des_DridreaPoison"] = {skill_table = {[0] = 0, [1] = 0, [2] = 1, [3] = 0, [4] = 0, [5] = 0 }},
+  ["T_Com_Mys_NecromancersSoulTrap"] = {fixed_cost = 26}, -- drops cost from 82.06 (~74 Mysticism for 100% chance)
+  ["T_Com_Mys_Tag"] = {fixed_cost = 25}, -- drops cost from 52.97 (~71 Mysticism for 100% chance)
+  ["T_Com_Mys_Lifesteal"] = {flat_mult = 0.8}, -- drops cost from 39.04 to 31.23 (~89 Mysticism for 100% chance)
+  ["T_Com_Ilu_SmokeAndMirrors"] = {fixed_cost = 28}, -- drops cost from 69.14 (~80 Illusion for 100% chance)
+  ["T_Com_Ilu_Skein"] = {fixed_cost = 28}, -- drops cost from 68.33 (~80 Illusion for 100% chance)
+  ["T_Com_Ilu_Confusion"] = {fixed_cost = 25}, -- drops cost from 46.06 (~71 Illusion for 100% chance)
+  ["T_Com_Res_Purify"] = {fixed_cost = 24, skill_table = {[0] = 0, [1] = 0, [2] = 0, [3] = 0, [4] = 0, [5] = 1}}, -- drops cost from 52.41 (~68 Restoration for 100% chance), forces 100% Restoration scaling to match its T_Com_Res ID
+  ["T_Com_Res_ImpossibleEffort"] = {fixed_cost = 25}, -- drops cost from 65.50 (~71 Restoration for 100% chance)
+  ["T_Com_Res_HealTrue"] = {fixed_cost = 28}, -- drops cost from 60.22 (~80 Restoration for 100% chance)
+  ["T_De_Res_RestoreFinesse"] = {fixed_cost = 20}, -- drops 8-effect stack from 39.76 (~57 Restoration for 100% chance)
+  ["T_De_Res_RestoreFortitude"] = {fixed_cost = 20}, -- drops 8-effect stack from 39.76 (~57 Restoration for 100% chance)
+  ["T_De_Res_RestoreSorcery"] = {fixed_cost = 20}, -- drops 8-effect stack from 39.76 (~57 Restoration for 100% chance)
+  ["TR_m3_RenesaFire"] = {fixed_cost = 28, skill_table = {[0] = 0.25, [1] = 0, [2] = 0.75, [3] = 0, [4] = 0, [5] = 0}},
+  ["TR_m7_LongJumpSpell"] = {fixed_cost = 26}, -- drops Halomie's Masterful Leap from ~56.2 (~74 Alteration for 100% chance)
+  ["TR_m7_SimpleFlight"] = {fixed_cost = 25}, -- drops Simple Flight from ~51.8 (~71 Alteration for 100% chance)
+  ["TR_m7_BaezaFear"] = {fixed_cost = 28, skill_table = {[0] = 0, [1] = 0.25, [2] = 0, [3] = 0.75, [4] = 0, [5] = 0}},
+  ["TR_m7_RenixiaScamps"] = {fixed_cost = 26}, -- drops Renixia's Escape from ~64.8 (~74 Conjuration for 100% chance)
+  ["TR_m4_q_mabrigash_ch"] = {fixed_cost = 25}, -- drops Serpentine Mesmer from ~51.4 (~71 Conjuration for 100% chance)
+  ["TR_m7_RenixiaAtronachs"] = {fixed_cost = 26}, -- drops Renixia's Firebloom from ~44.7 (~74 Conjuration for 100% chance)
+  ["TR_m7_Oth_MG_3_CallAid"] = {fixed_cost = 28}, -- drops Kharal's Call Aid from ~39.6 (~80 Conjuration for 100% chance)
+  ["TR_m7_SigillahShock"] = {fixed_cost = 30, skill_table = {[0] = 0, [1] = 0, [2] = 0.5, [3] = 0, [4] = 0.5, [5] = 0}},
+  ["TR_m7_IndrasiShock"] = {fixed_cost = 28}, -- drops Conduction from ~91 (~80 Destruction for 100% chance)
+  ["TR_m3_ArvsWeaken"] = {fixed_cost = 26, skill_table = {[0] = 0, [1] = 0, [2] = 0.25, [3] = 0.75, [4] = 0, [5] = 0}},
+  ["TR_m3_Khassarat_Power"] = {fixed_cost = 28}, -- drops Power of Oblivion from ~61 (~80 Destruction for 100% chance)
+  ["TR_m7_IndrasiFire"] = {fixed_cost = 27}, -- drops Flameblast from ~57 (~77 Destruction for 100% chance)
+  ["TR_m7_BaezaFire"] = {fixed_cost = 26}, -- drops Light that Engulfs from ~59 (~74 Destruction for 100% chance)
+  ["TR_m7_Dro'Jaaban_sp"] = {fixed_cost = 25}, -- drops Dro'Jaaban's Immolation from ~52 (~71 Destruction for 100% chance)
+  ["TR_m3_ReveaTelamSpell"] = {fixed_cost = 24, skill_table = {[0] = 0, [1] = 0, [2] = 0.75, [3] = 0.25, [4] = 0, [5] = 0}},
+  ["TR_m4_TJ_SpiderInvis"] = {fixed_cost = 22, skill_table = {[0] = 0, [1] = 0, [2] = 0, [3] = 1, [4] = 0, [5] = 0}}, -- scales off Illusion instead of 60/40 Dest/Illusion
+  ["TR_m2_q_A8_5_firespell"] = {skill_table = {[0] = 0, [1] = 0, [2] = 0.75, [3] = 0, [4] = 0, [5] = 0.25}},
+  ["TR_m7_BaezaPurify"] = {fixed_cost = 25, skill_table = {[0] = 0, [1] = 0, [2] = 0, [3] = 0, [4] = 0, [5] = 1}}, -- scales off Restoration
+  ["TR_m3_RenasoGalsLight"] = {fixed_cost = 26}, -- drops Dazzling Flourish from ~67 (~74 Illusion for 100% chance)
+  ["TR_m3_RaenorSpell"] = {fixed_cost = 26}, -- drops Raenor's Secret from ~62 (~74 Illusion for 100% chance)
+  ["TR_m3_DravaynChameleon"] = {fixed_cost = 26}, -- drops Dravayn's Obscured Visage from ~55 (~74 Illusion for 100% chance)
+  ["TR_m7_BaezaBlind"] = {fixed_cost = 25}, -- drops Light that Blinds from ~51 (~71 Illusion for 100% chance)
+  ["TR_m7_BaezaParalyze"] = {fixed_cost = 24}, -- drops Light that Holds from ~44 (~68 Illusion for 100% chance)
+  ["TR_m4_Ando_MG_8a_RewardSpell"] = {fixed_cost = 24, skill_table = {[0] = 0, [1] = 0, [2] = 0, [3] = 0.5, [4] = 0.5, [5] = 0}},
+  ["TR_m7_AmataryaAbsorb"] = {fixed_cost = 28}, -- drops Amatarya's Repurposing from ~64.2 (~80 Mysticism for 100% chance)
+  ["TR_m7_Ns_Olms_Gavel"] = {fixed_cost = 26}, -- drops Olms' Gavel from ~51.6 (~74 Mysticism for 100% chance)
+  ["TR_m3_Brother_AralorSpell"] = {fixed_cost = 26}, -- drops Aralor's Rebirth from ~85 (~74 Restoration for 100% chance)
+  ["TR_m7_Prestidigitation"] = {fixed_cost = 25}, -- drops Prestidigitation from ~51 (~71 Restoration for 100% chance)
+  ["TR_m3_AT_Armiger_sp"] = {fixed_cost = 24}, -- drops Armiger's Rest from ~48 (~68 Restoration for 100% chance)
+  ["TR_m3_HI_RoaDyr3_heal"] = {fixed_cost = 24}, -- drops Almalexia's Embrace from ~41 (~68 Restoration for 100% chance)
+  ["PC_m1_MG_Anv7_Spell"] = {fixed_cost = 27, skill_table = {[0] = 0, [1] = 0.5, [2] = 0.5, [3] = 0, [4] = 0, [5] = 0}},
+  ["Sky_qRe_KW_MG02_Spell"] = {fixed_cost = 25, skill_table = {[0] = 0, [1] = 0, [2] = 0, [3] = 0.25, [4] = 0.75, [5] = 0}},
   -- Necrocraft
   T_Bk_MysteriesOfTheWormTR = {fixed_cost = 40}, -- it costs 250 (!) in the mod?
   NC_ME_MassReanimation = {fixed_cost = 30}, -- 50 in the mod
